@@ -8,7 +8,7 @@ It provides a consolidated view of key sales metrics to help stakeholders monito
 
 ## 📸 Dashboard Preview
 
-![Amazon Sales Analysis Dashboard](./Dashboard/Screenshot/Dashboard.png)
+![Amazon Sales Analysis Dashboard](./Dashboard/Screenshot/Dashboard.PNG)
 
 ## 🎯 Project Objectives
 
@@ -62,16 +62,16 @@ It provides a consolidated view of key sales metrics to help stakeholders monito
 ## 📂 Repository Structure
 
 ```text
-Amazon-Sales-Analysis/
+PowerBi--Amazon Sales Analysis/
 │
 ├── README.md
 ├── Dashboard/
 │   ├── Amazon Sales Analysis.pbix
 │   └── Screenshot/
-│       └── Dashboard.png
+│       └── Dashboard.PNG
 │
 └── Dataset/
-    └── Amazon_Sales_Data.csv
+    └── Amazon_Sales_Data.XLSX
 ```
 
 ## 👨‍💻 Author - Ibrahim
